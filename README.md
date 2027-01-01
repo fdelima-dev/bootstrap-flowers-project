@@ -1,2 +1,2 @@
-![Projeto Flowers]('images/print.png')
+![Projeto Flowers](images/print.png)
 # bootstrap-flowers-project
